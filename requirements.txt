@@ -1,0 +1,4 @@
+pandas
+fastmcp
+google-genai
+python-dotenv
